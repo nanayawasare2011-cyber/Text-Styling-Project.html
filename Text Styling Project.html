@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Text Styling Properties</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(120deg, #89f7fe, #66a6ff);
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #222;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    /* Div styling */
+    div {
+      width: 300px;
+      height: 100px;
+      background-color: yellow;
+      border: 2px solid black;
+      margin: 20px auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      border-radius: 12px;
+      box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+    }
+
+    #myDiv {
+      transform: rotateX(180deg);
+    }
+
+    /* Typography */
+    .text1 {
+      color: red;
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    .p1 {
+      color: blueviolet;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 20px;
+    }
+
+    /* Text shadow */
+    #text {
+      text-shadow: 3px 3px 6px #CC5500;
+    }
+
+    /* Box shadow */
+    #box {
+      box-shadow: 9px 9px 20px #301934;
+      padding: 10px;
+      margin: 20px auto;
+      background: #f9f9f9;
+      width: 400px;
+      border-radius: 10px;
+    }
+
+    /* Text indent */
+    #indent {
+      text-indent: 50%;
+      font-size: 18px;
+      font-style: italic;
+      background: rgba(255,255,255,0.8);
+      padding: 10px;
+      margin: 20px auto;
+      width: 60%;
+      border-radius: 8px;
+      box-shadow: 4px 4px 12px rgba(0,0,0,0.2);
+    }
+
+    /* Link button */
+    a.join-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #ff5722;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    a.join-btn:hover {
+      background: #e64a19;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to Codingal</h1>
+  <p>Ready to learn the text styling properties....</p>
+
+  <!-- Rotate Example -->
+  <div>
+    Codingal
+  </div>
+  <div id="myDiv">
+    CODINGAL
+  </div>
+
+  <!-- Typography Example -->
+  <h1>Typography</h1>
+  <p class="text1">Codingal makes learning fun and exciting!</p>
+  <p class="p1">
+    🚀 Join us on 
+    <a href="https://www.codingal.com" target="_blank" class="join-btn">Codingal</a> 
+    to start your coding journey today!
+  </p>
+
+  <!-- Shadows Example -->
+  <h1 id="text">Codingal makes learning shine with creativity ✨</h1>
+  <h1 id="box">Join Codingal today and shape your coding future! 🚀</h1>
+
+  <!-- Indent Example -->
+  <p id="indent">Codingal empowers kids to become future innovators. ✨</p>
+
+</body>
+</html>
